@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  background: white;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  background: dodgerblue;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.add-btn {
+  background: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.filters {
+  background: wheat;
+  padding: 15px;
+  display: flex;
+  gap: 30px;
+}
+
+.filters select {
+  margin-left: 10px;
+}
+
+.add-task {
+  padding: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+.add-task input,
+.add-task select {
+  padding: 6px;
+}
+
+.board {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.column {
+  flex: 1;
+  background: #d1d5db;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.task-card {
+  background: white;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.badge {
+  padding: 3px 8px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.low { background: lightgreen; }
+.medium { background: yellow; }
+.high { background: #c64747; }
+
+.due {
+  font-size: 12px;
+  color: grey;
+}
+
+.actions {
+  margin-top: 8px;
+  display: flex;
+  gap: 8px;
+}
+
+.delete {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+.edit {
+  background: dodgerblue;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+
+
